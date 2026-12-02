@@ -1,0 +1,2 @@
+# companion
+Personal AI assistant 
